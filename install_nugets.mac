@@ -1,0 +1,19 @@
+# Install NuGet packages for ImguiTest
+# Run from C:\Sources\ImguiTest directory
+
+ECHO Installing ImGui.NET...
+PROJ NUGET ImGui.NET
+
+ECHO Installing Silk.NET.Windowing...
+PROJ NUGET Silk.NET.Windowing
+
+ECHO Installing Silk.NET.OpenGL...
+PROJ NUGET Silk.NET.OpenGL
+
+ECHO Installing Silk.NET.Input...
+PROJ NUGET Silk.NET.Input
+
+ECHO Installing Silk.NET.OpenGL.Extensions.ImGui...
+PROJ NUGET Silk.NET.OpenGL.Extensions.ImGui
+
+ECHO Done!

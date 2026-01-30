@@ -1,0 +1,83 @@
+[2026-01-30 15:16:04.994] ========================================
+[2026-01-30 15:16:04.995] ImguiTest Application Starting
+[2026-01-30 15:16:04.995] ========================================
+[2026-01-30 15:16:04.995] CLR Version: 4.0.30319.42000
+[2026-01-30 15:16:04.995] OS: Microsoft Windows NT 6.2.9200.0
+[2026-01-30 15:16:04.995] 64-bit Process: True
+[2026-01-30 15:16:04.995] Current Directory: C:\VFP\XSharp\Shell
+[2026-01-30 15:16:04.999] EXE Location: C:\Sources\ImguiTest\Bin\Debug\ImguiTest.exe
+[2026-01-30 15:16:04.999] Checking required assemblies...
+[2026-01-30 15:16:04.999]   Loading Silk.NET.Windowing.Common...
+[2026-01-30 15:16:05.053]   Loaded: Silk.NET.Windowing.Common, Version=2.23.0.0, Culture=neutral, PublicKeyToken=null
+[2026-01-30 15:16:05.053]   Loading Silk.NET.OpenGL...
+[2026-01-30 15:16:05.136]   Loaded: Silk.NET.OpenGL, Version=2.23.0.0, Culture=neutral, PublicKeyToken=null
+[2026-01-30 15:16:05.136]   Loading Silk.NET.OpenGL.Extensions.ImGui...
+[2026-01-30 15:16:05.190]   Loaded: Silk.NET.OpenGL.Extensions.ImGui, Version=2.23.0.0, Culture=neutral, PublicKeyToken=null
+[2026-01-30 15:16:05.190]   Loading ImGui.NET...
+[2026-01-30 15:16:05.254]   Loaded: ImGui.NET, Version=1.91.6.1, Culture=neutral, PublicKeyToken=null
+[2026-01-30 15:16:05.259] Creating ImGuiApplication...
+[2026-01-30 15:16:05.399] ImGuiApplication.Constructor() starting...
+[2026-01-30 15:16:05.399]   Creating WindowOptions...
+[2026-01-30 15:16:05.399]   WindowOptions created
+[2026-01-30 15:16:05.399]   Creating Window...
+[2026-01-30 15:16:05.596]   Window created: Silk.NET.Windowing.Glfw.GlfwWindow
+[2026-01-30 15:16:05.596]   Attaching event handlers...
+[2026-01-30 15:16:05.599]   Event handlers attached
+[2026-01-30 15:16:05.599] ImGuiApplication.Constructor() completed
+[2026-01-30 15:16:05.599] ImGuiApplication created successfully
+[2026-01-30 15:16:05.599] Calling Run()...
+[2026-01-30 15:16:05.599] ImGuiApplication.Run() starting window loop...
+[2026-01-30 15:16:05.991] OnLoad() starting...
+[2026-01-30 15:16:05.991]   Creating OpenGL context...
+[2026-01-30 15:16:05.993]   OpenGL created: Silk.NET.OpenGL.GL
+[2026-01-30 15:16:05.993]   Creating Input context...
+[2026-01-30 15:16:06.302]   Input created: Silk.NET.Input.Glfw.GlfwInputContext
+[2026-01-30 15:16:06.302]   Creating ImGuiController...
+[2026-01-30 15:16:06.327]   ImGuiController created
+[2026-01-30 15:16:06.327]   Creating PersonViewModel...
+[2026-01-30 15:16:06.333]   PersonViewModel created
+[2026-01-30 15:16:06.333]   Creating PersonFormView...
+[2026-01-30 15:16:06.333]   PersonFormView created
+[2026-01-30 15:16:06.333]   Configuring ImGui style...
+[2026-01-30 15:16:06.333]   Style configured
+[2026-01-30 15:16:06.333] OnLoad() completed successfully
+[2026-01-30 15:16:06.351] OnRender() - First render frame starting...
+[2026-01-30 15:16:10.825] OnResize(800x601)
+[2026-01-30 15:16:10.847] OnResize(801x607)
+[2026-01-30 15:16:10.861] OnResize(811x652)
+[2026-01-30 15:16:10.866] OnResize(815x673)
+[2026-01-30 15:16:10.866] OnResize(824x703)
+[2026-01-30 15:16:10.882] OnResize(827x713)
+[2026-01-30 15:16:10.887] OnResize(832x730)
+[2026-01-30 15:16:10.897] OnResize(841x756)
+[2026-01-30 15:16:10.908] OnResize(844x763)
+[2026-01-30 15:16:10.910] OnResize(851x779)
+[2026-01-30 15:16:10.922] OnResize(856x790)
+[2026-01-30 15:16:10.928] OnResize(860x800)
+[2026-01-30 15:16:10.942] OnResize(868x815)
+[2026-01-30 15:16:10.949] OnResize(872x824)
+[2026-01-30 15:16:10.959] OnResize(875x833)
+[2026-01-30 15:16:10.964] OnResize(877x839)
+[2026-01-30 15:16:10.973] OnResize(879x846)
+[2026-01-30 15:16:10.980] OnResize(881x853)
+[2026-01-30 15:16:10.980] OnResize(882x856)
+[2026-01-30 15:16:10.995] OnResize(883x862)
+[2026-01-30 15:16:11.004] OnResize(885x871)
+[2026-01-30 15:16:11.012] OnResize(886x873)
+[2026-01-30 15:16:11.012] OnResize(886x877)
+[2026-01-30 15:16:11.022] OnResize(888x883)
+[2026-01-30 15:16:11.032] OnResize(890x888)
+[2026-01-30 15:16:11.038] OnResize(892x893)
+[2026-01-30 15:16:11.053] OnResize(895x899)
+[2026-01-30 15:16:11.059] OnResize(897x903)
+[2026-01-30 15:16:11.063] OnResize(900x909)
+[2026-01-30 15:16:11.077] OnResize(902x917)
+[2026-01-30 15:16:11.085] OnResize(905x922)
+[2026-01-30 15:16:11.093] OnResize(906x925)
+[2026-01-30 15:16:11.100] OnResize(907x926)
+[2026-01-30 15:16:11.104] OnResize(907x927)
+[2026-01-30 15:16:18.542] OnClosing() - Cleaning up resources...
+[2026-01-30 15:16:18.555] OnClosing() - Resources cleaned up successfully
+[2026-01-30 15:16:18.595] ImGuiApplication.Run() completed
+[2026-01-30 15:16:18.595] Run() completed normally
+[2026-01-30 15:16:18.595] Application exiting

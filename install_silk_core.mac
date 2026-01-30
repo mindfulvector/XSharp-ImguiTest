@@ -1,0 +1,15 @@
+# Install Silk.NET core packages
+
+ECHO Installing Silk.NET.Core...
+PROJ NUGET Silk.NET.Core
+
+ECHO Installing Silk.NET.Windowing.Common...
+PROJ NUGET Silk.NET.Windowing.Common
+
+ECHO Installing Silk.NET.Input.Common...
+PROJ NUGET Silk.NET.Input.Common
+
+ECHO Installing Silk.NET.Maths...
+PROJ NUGET Silk.NET.Maths
+
+ECHO Done!
